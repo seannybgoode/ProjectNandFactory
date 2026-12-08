@@ -1,0 +1,57 @@
+[gd_scene format=3 uid="uid://dp23flu12mba8"]
+
+[sub_resource type="Theme" id="Theme_ck2dp"]
+
+[node name="Node2D" type="Node2D" unique_id=1612515583]
+
+[node name="ItemList" type="ItemList" parent="." unique_id=866956542]
+offset_left = 26.0
+offset_top = 567.0
+offset_right = 1135.0
+offset_bottom = 633.0
+
+[node name="GraphEdit" type="GraphEdit" parent="." unique_id=1708690723]
+offset_left = 1.0
+offset_top = -2.0
+offset_right = 1150.0
+offset_bottom = 644.0
+scroll_offset = Vector2(-101.60327, -100.0661)
+right_disconnects = true
+minimap_enabled = false
+show_zoom_label = true
+
+[node name="GraphNode" type="GraphNode" parent="GraphEdit" unique_id=1811446766]
+layout_mode = 0
+offset_left = 192.0
+offset_top = 104.0
+offset_right = 314.0
+offset_bottom = 208.0
+mouse_filter = 1
+theme = SubResource("Theme_ck2dp")
+position_offset = Vector2(90.39673, 3.933899)
+draggable = false
+title = "Input"
+ignore_invalid_connection_type = true
+slot/0/left_enabled = false
+slot/0/left_type = 0
+slot/0/left_color = Color(1, 1, 1, 1)
+slot/0/left_icon = null
+slot/0/right_enabled = true
+slot/0/right_type = 0
+slot/0/right_color = Color(1, 1, 1, 1)
+slot/0/right_icon = null
+slot/0/draw_stylebox = true
+
+[node name="Label" type="Label" parent="GraphEdit/GraphNode" unique_id=1971335027]
+layout_mode = 2
+text = "Output"
+
+[node name="GraphNode2" type="GraphNode" parent="GraphEdit" unique_id=961454060]
+layout_mode = 0
+offset_left = 500.0
+offset_top = 122.0
+offset_right = 602.0
+offset_bottom = 177.0
+mouse_filter = 1
+position_offset = Vector2(398.39673, 21.933899)
+title = "Test"
