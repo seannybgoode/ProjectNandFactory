@@ -15,17 +15,16 @@ offset_left = 1.0
 offset_top = -2.0
 offset_right = 1150.0
 offset_bottom = 644.0
-scroll_offset = Vector2(-101.60327, -100.0661)
 right_disconnects = true
 minimap_enabled = false
 show_zoom_label = true
 
 [node name="GraphNode" type="GraphNode" parent="GraphEdit" unique_id=1811446766]
 layout_mode = 0
-offset_left = 192.0
-offset_top = 104.0
-offset_right = 314.0
-offset_bottom = 208.0
+offset_left = 90.39673
+offset_top = 3.933899
+offset_right = 212.39673
+offset_bottom = 107.9339
 mouse_filter = 1
 theme = SubResource("Theme_ck2dp")
 position_offset = Vector2(90.39673, 3.933899)
@@ -48,10 +47,10 @@ text = "Output"
 
 [node name="GraphNode2" type="GraphNode" parent="GraphEdit" unique_id=961454060]
 layout_mode = 0
-offset_left = 500.0
-offset_top = 122.0
-offset_right = 602.0
-offset_bottom = 177.0
+offset_left = 398.39673
+offset_top = 21.933899
+offset_right = 500.39673
+offset_bottom = 76.9339
 mouse_filter = 1
 position_offset = Vector2(398.39673, 21.933899)
 title = "Test"
