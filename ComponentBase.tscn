@@ -1,0 +1,8 @@
+[gd_scene format=3 uid="uid://c531sgne0lq6j"]
+
+[ext_resource type="Script" uid="uid://b3ltcx0mg7672" path="res://ComponentBase.cs" id="1_xpdva"]
+
+[node name="ComponentBase" type="GraphNode" unique_id=1545772150]
+offset_right = 242.0
+offset_bottom = 161.0
+script = ExtResource("1_xpdva")
