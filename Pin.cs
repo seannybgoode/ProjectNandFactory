@@ -3,11 +3,12 @@ using System;
 using System.Collections.Generic;
 using System.Text;
 
-namespace ProjectNandFactory
+namespace ProjectNandFactory 
 {
-    public class Pin
+    public class Pin : ComponentBase
     {
         public String Name;
+        public Guid id;
         public bool State
         {
             get;
@@ -20,7 +21,14 @@ namespace ProjectNandFactory
             }
         }
 
-        public Action<bool> OnStateChanged;
+        public override Action<bool> OnStateChanged { get; set; }
+
+        public Pin(string name)
+        {
+            id = Guid.NewGuid();
+            Name = name;
+            State = false;
+        }
 
         public void ConnectPin(Nand other)
         {

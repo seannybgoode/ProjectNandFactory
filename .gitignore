@@ -2,5 +2,5 @@
 .godot/
 /android/
 
-# Visual Studio ignores
+#vs ignores
 .vs/

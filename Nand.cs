@@ -1,9 +1,8 @@
 using System;
-using System;
 
 namespace ProjectNandFactory
 {
-    public class Nand
+    public class Nand : ComponentBase
     {
         public bool aIn
         {
@@ -30,34 +29,28 @@ namespace ProjectNandFactory
             }
         }
         public bool output { get; private set; }
+        public Guid Id { get; private set; }
+        public string Name { get; private set; }
 
-        public Action<bool> OnStateChanged;
+        public override Action<bool> OnStateChanged { get; set; }
 
 
 
         public Nand()
         {
+            Id = Guid.NewGuid();
+            Name = "Nand";
             aIn = false;
             bIn = false;
             output = true;
         }
 
-        public void ConnectA(Nand other)
+        public void ConnectA(ComponentBase other)
         {
             other.OnStateChanged += (value) => aIn = value;
         }
 
-        public void ConnectB(Nand other)
-        {
-            other.OnStateChanged += (value) => bIn = value;
-        }
-
-        public void ConnectA(Pin other)
-        {
-            other.OnStateChanged += (value) => aIn = value;
-        }
-
-        public void ConnectB(Pin other)
+        public void ConnectB(ComponentBase other)
         {
             other.OnStateChanged += (value) => bIn = value;
         }
